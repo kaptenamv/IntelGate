@@ -5,7 +5,6 @@
 Download the right macOS installer for your Intel Mac, with clear warnings and a bootable USB creator.
 
 ![IntelGate](screenshots/screenshot-1.png)
-![IntelGate](screenshots/screenshot-2.png)
 
 ## What it does
 
