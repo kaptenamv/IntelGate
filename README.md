@@ -1,9 +1,11 @@
 # IntelGate
 
-**[Download IntelGate free](https://github.com/twvwy4byt7-droid/IntelGate/releases/latest)**
+**[Download IntelGate free](https://www.getly.store/product/download-macos-installer-for-intel-mac-bootable-usb-creator-intelgate)**
 
 Download the right macOS installer for your Intel Mac, with clear warnings and a bootable USB creator.
 
+![IntelGate](screenshots/screenshot-1.webp)
+![IntelGate](screenshots/screenshot-2.webp)
 
 ## What it does
 
